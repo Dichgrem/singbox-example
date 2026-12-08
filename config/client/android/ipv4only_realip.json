@@ -137,11 +137,31 @@
         "outbound": "direct"
       },
       {
-        "rule_set": "geoip-cn",
+        "action": "resolve"
+      },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": "geoip-cn"
+          },
+          {
+            "rule_set": "geosite-geolocation-!cn",
+            "invert": true
+          }
+        ],
         "outbound": "direct"
       }
     ],
     "rule_set": [
+      {
+        "tag": "geosite-geolocation-!cn",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://cdn.jsdelivr.net/gh/SagerNet/sing-geosite@rule-set/geosite-geolocation-!cn.srs",
+        "http_client": "rule-set-direct"
+      },
       {
         "type": "remote",
         "tag": "geosite-cn",

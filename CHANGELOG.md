@@ -1,5 +1,13 @@
 # Changelog
 
+## v5.89.0
+
+- 客户端路由：`sniff` 挪到规则最前（原先在末尾，域名类规则对 TUN 首包无效）
+- 客户端路由（realip）：`geoip-cn` 前新增 `resolve`，让 mixed/系统代理入口的纯域名连接也能按 IP 判定
+- 客户端路由（realip）：`geoip-cn` 改为 `logical and` + `geosite-geolocation-!cn` 取反，避免海外域名解析到国内 IP 时误直连
+- 新增规则集 `geosite-geolocation-!cn`（SagerNet sing-geosite，jsdelivr 镜像）
+- 文档：`6_route.md` 同步新顺序与规则说明
+
 ## v5.88.0
 
 - 修复 sing-box 内核下载地址：Alpine 改用官方 `-musl` 资产（命名由 `_` 改为 `-`），并同步修正解压目录名

@@ -135,6 +135,15 @@
   "route": {
     "rules": [
       {
+        "action": "sniff",
+        "sniffer": [
+          "http",
+          "tls",
+          "quic",
+          "dns"
+        ]
+      },
+      {
         "inbound": "tun-in",
         "port": 53,
         "action": "hijack-dns"
@@ -154,15 +163,6 @@
       {
         "rule_set": "geoip-cn",
         "outbound": "direct"
-      },
-      {
-        "action": "sniff",
-        "sniffer": [
-          "http",
-          "tls",
-          "quic",
-          "dns"
-        ]
       }
     ],
     "rule_set": [
