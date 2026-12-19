@@ -218,6 +218,8 @@ DEV 子菜单提供 [oneclickvirt/ecs](https://github.com/oneclickvirt/ecs) 的�
 
 | 版本 | 日期 | 变更 |
 |------|------|------|
+| 5.89.0 | 2026-12 | 客户端路由：sniff 前置；realip 新增 resolve 与 geosite-geolocation-!cn 防误判 |
+| 5.88.0 | 2026-10 | 修复 sing-box 内核下载资产与架构映射（Alpine musl、Debian 32 位命名） |
 | 5.87.0 | 2026-09 | sing-box 1.14.0 兼容：Trojan ACME 迁移 certificate_provider；Reality 改用 route.final |
 | 5.70.0 | 2026-05 | 双频道更新（stable→main, beta→dev）；频道切换持久化；Banner 显示频道 |
 | 5.60.0 | 2026-05 | Subhatch 节点上传（选择性上传，配置持久化）；异步版本检查 |
